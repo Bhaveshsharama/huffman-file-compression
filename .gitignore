@@ -1,0 +1,21 @@
+# Compiled binaries
+*.exe
+*.out
+*.o
+*.obj
+
+# Compressed / generated files
+*.bin
+
+# Temporary test outputs
+output.txt
+restored.txt
+big_output.txt
+
+# Large test inputs
+big.txt
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
